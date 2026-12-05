@@ -33,7 +33,8 @@
 ## 自動上架
 - 工具在 ~/tools/wydzp-release（不放在網站 repo，避免提前公開）：`release_episode.py N` 從 YouTube / Spotify embed / Apple lookup 抓「EPN｜」那集，卡片草稿放 pending/epN.html（{DATE}{TITLE}{LISTEN} 自動帶入）＋ epN.jump（快速連結短名）。Spotify/Apple 還沒出來就先連節目首頁，再跑一次會換成單集。
 - 排程用 launchd（~/Library/LaunchAgents/com.wydzp.release-epN.plist），Mac 要開著；紀錄在 release.log。影片實際上架可能比預定晚（EP6 預定 8:00、實際 9:34），Mac 睡著時重試會暫停，上架後最好再手動跑一次確認。
-- IG 貼文圖卡版型：~/tools/wydzp-release/igcard/template.html（1080×1350，照 EP5 Reels 封面風格），改集數與來賓後用 headless Chrome 截圖。
+- IG 貼文圖卡：範本是 ~/tools/wydzp-release/igcard/範本_EP6_IG貼文.jpg（4:5）。深色底；左上「🎙 PODCAST」、右上「原來你在做這個」；大字空心 EPn；來賓名字（大白字）＋單位 職稱；短橫線；來賓金句「…」＋兩行說明；hashtag；右下「已上架」標籤。不要用 Reels 封面那種淺色版型。
+- 使用者說「照之前格式」時，先找到原圖給他看、確認是哪一張才動手，不要自己猜（EP6 曾誤用 Reels 封面）。
 
 ## 待辦
 - 更新節奏：每週六上架正片（首頁有「每週六更新」標籤），週五放預告。
