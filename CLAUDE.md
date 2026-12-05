@@ -27,12 +27,13 @@
 - EP3（2026.11.14）葉時昊 Hank Yeh｜工研院資通所 副經理 → itri.org.tw
 - EP4（2026.11.21）郭明宗｜小叮噹科學主題樂園 總經理 → 目前連 Google 地圖（待換官網）
 - EP5（2026.11.28）楊玉玲｜心路基金會 處長 → 心路官網與捐款頁（加 UTM，註明節目不經手款項）。YouTube 正片 ia14mpGnQw8（另一支 RFe0a3cYkIA「一位心路媽媽的願望」是短片，不放）。
-- EP6（預定 2026.12.05）李冠甫｜達心聯合治療所 所長・物理治療師（官網寫「負責人」，使用者說用所長）→ dashingopst.com、FB DashingOPST。
+- EP6（2026.12.05）「身體會說話，物理治療師聽得懂」李冠甫｜達心聯合治療所 所長・物理治療師（官網寫「負責人」，使用者說用所長）→ dashingopst.com、FB DashingOPST。
 - 下集預告：目前沒有。
 
 ## 自動上架
 - 工具在 ~/tools/wydzp-release（不放在網站 repo，避免提前公開）：`release_episode.py N` 從 YouTube / Spotify embed / Apple lookup 抓「EPN｜」那集，卡片草稿放 pending/epN.html（{DATE}{TITLE}{LISTEN} 自動帶入）＋ epN.jump（快速連結短名）。Spotify/Apple 還沒出來就先連節目首頁，再跑一次會換成單集。
-- 排程用 launchd（~/Library/LaunchAgents/com.wydzp.release-epN.plist），Mac 要開著；紀錄在 release.log。
+- 排程用 launchd（~/Library/LaunchAgents/com.wydzp.release-epN.plist），Mac 要開著；紀錄在 release.log。影片實際上架可能比預定晚（EP6 預定 8:00、實際 9:34），Mac 睡著時重試會暫停，上架後最好再手動跑一次確認。
+- IG 貼文圖卡版型：~/tools/wydzp-release/igcard/template.html（1080×1350，照 EP5 Reels 封面風格），改集數與來賓後用 headless Chrome 截圖。
 
 ## 待辦
 - 更新節奏：每週六上架正片（首頁有「每週六更新」標籤），週五放預告。
