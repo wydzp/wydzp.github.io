@@ -450,5 +450,25 @@ footer b{color:var(--ink)}
   </footer>
 
 </div>
+<script>
+/* 直接跳到某一集：支援 #ep5 和 ?ep=5（Facebook、LINE 等 App 內建瀏覽器有時會吃掉 #，?ep= 比較不會）。
+   字型載入完再對一次位置，避免版面位移。 */
+(function(){
+  function target(){
+    var m=(location.hash||'').match(/^#(ep\d+|next)$/i);
+    if(m) return document.getElementById(m[1].toLowerCase());
+    var q=new URLSearchParams(location.search).get('ep');
+    if(q && /^\d+$/.test(q)) return document.getElementById('ep'+q);
+    return null;
+  }
+  function go(){var el=target(); if(el) el.scrollIntoView({block:'start',behavior:'auto'});}
+  if(!target()) return;
+  if('scrollRestoration' in history) history.scrollRestoration='manual';
+  go();
+  window.addEventListener('load',go);
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(go);
+  setTimeout(go,600);
+})();
+</script>
 </body>
 </html>
