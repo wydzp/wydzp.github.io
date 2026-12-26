@@ -29,7 +29,8 @@
 - EP5（2026.11.28）楊玉玲｜心路基金會 處長 → 心路官網與捐款頁（加 UTM，註明節目不經手款項）。YouTube 正片 ia14mpGnQw8（另一支 RFe0a3cYkIA「一位心路媽媽的願望」是短片，不放）。
 - EP6（2026.12.05）「身體會說話，物理治療師聽得懂」李冠甫｜達心聯合治療所 負責人・物理治療師（職稱用「負責人」，不要寫所長）→ dashingopst.com、FB DashingOPST。
 - EP7（2026.12.12）「醫生要醫的，有時候不只是病」黃俊文｜中國醫藥大學新竹附設醫院 消化科 主治醫師 → 醫院醫師介紹頁 cmu-hch.cmu.edu.tw/Doctor/DoctorInfo/312。YouTube G3xe6H3ZwqY。
-- EP8（2026.12.19）「從週末咖啡車到自家烘焙，一杯好咖啡的背後」張睿麟｜達利咖啡 老闆 → dalicafe.net。YouTube JEyf6muTg8k、Apple i=1000808326202。Spotify 單集網址還沒查到，先連節目首頁，查到再換。
+- EP8（2026.12.19）「從週末咖啡車到自家烘焙，一杯好咖啡的背後」張睿麟｜達利咖啡 老闆 → dalicafe.net。YouTube JEyf6muTg8k、Apple i=1000808326202、Spotify 7uFLbaBrnZJ3LK7tDkGXC1。
+- EP9（2026.12.26）「在廚房熬了十年，才敢說我會了」廖冠洲｜新埔 日勝飲食店 負責人 → 目前連 Google 地圖（無官網）。YouTube cUScKdXUq68、Apple i=1000809436502、Spotify 71uK7mP8cZ2HI8OcCQgpYZ。
 - 下集預告：目前沒有。
 
 ## 自動上架
